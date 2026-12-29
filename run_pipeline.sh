@@ -5,7 +5,7 @@ usage() {
     cat <<'EOF'
 Usage: bash run_pipeline.sh -1 <R1.fastq[.gz]> [-2 <R2.fastq[.gz]>] -r <ref.fasta> -a <aligner> -o <outdir> [-t threads] [--regen_docker_image] [--no-user-map]
 
-Aligners supported: bwa, minimap2, star
+Supported aligners: bwa, minimap2, star
 EOF
 }
 

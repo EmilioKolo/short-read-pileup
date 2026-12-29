@@ -8,7 +8,7 @@ usage() {
 Usage: entrypoint.sh -1 <R1.fastq[.gz]> [-2 <R2.fastq[.gz]>] -r <ref.fasta> -a <aligner> -o <outdir> [-t threads]
 
 
-Aligners supported: bwa, minimap2, star (read lengths must be <= 650 for star)
+Supported aligners: bwa, minimap2, star (read lengths must be <= 650 for star)
 EOF
 }
 
